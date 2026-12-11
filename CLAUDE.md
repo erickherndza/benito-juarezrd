@@ -26,7 +26,6 @@ modo claro/oscuro, carpetas de fotos, visor ampliado y formulario.
 ## Pendientes
 
 - El formulario de contacto solo valida; no envía nada. Falta un servicio de correo (p. ej. Formspree).
-- El correo institucional es un marcador: `[correo@institucional.edu.do]`.
 
 ## Fotos y datos
 
