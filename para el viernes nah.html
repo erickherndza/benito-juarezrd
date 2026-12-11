@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi primera página web - Jesús Reinoso</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CABECERA: Logo + Menú + Botones -->
+  <header>
+    <div class="logo">
+      <a href="#inicio">
+        <img src="https://placeholder.com" alt="Logotipo de Jesús Reinoso">
+      </a>
+    </div>
+
+    <nav class="menu">
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#equipo">Comunidad</a></li>
+        <li><a href="#contacto" class="btn-nav">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+    <!-- SECCIÓN 1: Subtítulo + Párrafo + Imagen -->
+    <section id="sobre-mi" class="section-1">
+      <div class="contenido-texto">
+        <h1>Jesús Reinoso</h1>
+        <h2>Sobre mí y mi actitud</h2>
+        <p>Soy alto, morenito, tengo pelo afro, pelo negro y ojos negros. Me gusta trabajar y aprender todo lo posible; no soy una persona de estar aburrida, me divierto hasta trabajando.</p>
+        <a href="#contacto" class="call-to-action">Trabajemos juntos</a>
+      </div>
+      <div class="contenido-img">
+        <img src="https://placeholder.com" alt="Foto de Jesús Reinoso">
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: Subtítulo + Información + Tarjetas (Card) + Mínimo 200 personas -->
+    <section id="equipo" class="section-2">
+      <h2>Nuestra Red y Comunidad</h2>
+      <p>Contamos con una comunidad activa y en crecimiento de <strong>más de 250 personas</strong> comprometidas con el trabajo, la innovación y el aprendizaje constante en cada proyecto que emprendemos.</p>
+
+      <div class="contenedor-cards">
+        <article class="card">
+          <img src="https://placeholder.com" alt="Trabajo en equipo">
+          <h3>Compromiso</h3>
+          <p>Dedicación total en cada tarea, disfrutando el proceso y aportando energía positiva.</p>
+        </article>
+
+        <article class="card">
+          <img src="https://placeholder.com" alt="Aprendizaje continuo">
+          <h3>Aprendizaje</h3>
+          <p>Capacitación constante para dominar nuevas herramientas y superar cualquier reto.</p>
+        </article>
+
+        <article class="card">
+          <img src="https://placeholder.com" alt="Comunidad de más de 200 personas">
+          <h3>+250 Personas</h3>
+          <p>Una red amplia de colaboradores, clientes y profesionales conectados día a día.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA (FOOTER) -->
+  <footer id="contacto">
+    <div class="footer-grid">
+      
+      <!-- Columna 1: Logo Footer -->
+      <div class="logofooter">
+        <img src="https://placeholder.com" alt="Logo empresa en pie de página">
+        <p>Pasión por el trabajo bien hecho.</p>
+      </div>
+
+      <!-- Columna 2: Dirección, Ubicación, Empresa, Teléfono y WhatsApp -->
+      <div class="direccion">
+        <h3>Información de Contacto</h3>
+        <p><strong>Empresa:</strong> Reinoso Soluciones</p>
+        <p><strong>Ubicación:</strong> Santo Domingo, República Dominicana</p>
+        <p><strong>Teléfono:</strong> +1 (809) 555-0199</p>
+        <p><strong>Email:</strong> <a href="mailto:contacto@jesusreinoso.com" class="email">contacto@jesusreinoso.com</a></p>
+        
+        <!-- Call to Action WhatsApp -->
+        <a href="https://wa.me" target="_blank" id="whatsapp" class="whatsapp call-to-action">
+          💬 Escríbenos por WhatsApp
+        </a>
+      </div>
+
+      <!-- Columna 3: Formulario de Contacto -->
+      <div class="formulario-contacto">
+        <h3>Envíanos un mensaje</h3>
+        <form action="#" method="post">
+          <input type="text" name="nombre" placeholder="Tu nombre" required>
+          <input type="email" name="email" placeholder="Tu correo electrónico" required>
+          <textarea name="mensaje" rows="3" placeholder="Escribe tu mensaje aquí..." required></textarea>
+          <button type="submit" class="call-to-action">Enviar Mensaje</button>
+        </form>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
