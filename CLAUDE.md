@@ -14,6 +14,8 @@ Web del Centro en Artes Benito Juárez (Cristo Rey, Santo Domingo). Responder y 
 - `index.html.html`, `para el viernes nah.html`, `style.css`: ejercicios aparte (página personal de un estudiante).
 - `anuncio.rtf` y las imágenes sueltas de la raíz no se usan en `index.html`.
 
+- `img/eventos/`: fotos de la carpeta "Eventos escolares" que van como archivo, no en base64.
+
 ## Editar `index.html`
 
 Pesa unos 2,5 MB por el base64: no leerlo entero. Para ver solo el código:
